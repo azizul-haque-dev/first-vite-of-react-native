@@ -1,12 +1,12 @@
 import React from "react";
 import { Text, View } from "react-native";
 
-const Setting = () => {
+const SignIn = () => {
   return (
     <View>
-      <Text>Setting</Text>
+      <Text>SignIn</Text>
     </View>
   );
 };
 
-export default Setting;
+export default SignIn;
