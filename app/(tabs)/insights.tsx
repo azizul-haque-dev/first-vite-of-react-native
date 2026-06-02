@@ -1,11 +1,12 @@
+import SafeArea from "@/components/common/SafeArea";
 import React from "react";
-import { Text, View } from "react-native";
+import { Text } from "react-native";
 
 const Insights = () => {
   return (
-    <View>
+    <SafeArea>
       <Text>Insights</Text>
-    </View>
+    </SafeArea>
   );
 };
 

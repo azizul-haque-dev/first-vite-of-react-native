@@ -1,12 +1,12 @@
 import React from "react";
 import { Text, View } from "react-native";
 
-const Subscription = () => {
+const SignUp = () => {
   return (
     <View>
-      <Text>Subscription</Text>
+      <Text>SignUp</Text>
     </View>
   );
 };
 
-export default Subscription;
+export default SignUp;

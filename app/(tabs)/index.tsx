@@ -1,10 +1,11 @@
+import SafeArea from "@/components/common/SafeArea";
 import "@/global.css";
 import { Link } from "expo-router";
-import { Text, View } from "react-native";
+import { Text } from "react-native";
 
 export default function Index() {
   return (
-    <View className="flex-1 items-center justify-center bg-background">
+    <SafeArea className="flex-1 items-center justify-center bg-background">
       <Text className="text-xl font-bold text-success">
         Welcome to Nativewind!
       </Text>
@@ -13,6 +14,12 @@ export default function Index() {
         className="mt-4 rounded bg-primary px-4 py-2 text-white"
       >
         Get Started
+      </Link>
+      <Link
+        href="/(auth)/sign-in"
+        className="mt-4 rounded bg-primary px-4 py-2 text-white"
+      >
+        sign in
       </Link>
       <Link
         className="mt-4 rounded bg-primary px-4 py-2 text-white"
@@ -28,6 +35,6 @@ export default function Index() {
         {" "}
         Link to claude code
       </Link>
-    </View>
+    </SafeArea>
   );
 }
